@@ -1,0 +1,5 @@
+{
+  "name": "Arlo Archiver",
+  "description": "A centralized dashboard for managing Arlo camera recordings, live streams, and long-term archival on your local VPS.",
+  "requestFramePermissions": []
+}
