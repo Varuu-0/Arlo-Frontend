@@ -1,0 +1,22 @@
+{
+    "name": "Arlo Frontend Dev Environment",
+    "build": {
+        "dockerfile": "Dockerfile",
+        "context": ".."
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "dbaeumer.vscode-eslint",
+                "esbenp.prettier-vscode"
+            ]
+        }
+    },
+    "workspaceFolder": "/app",
+    "workspaceMount": "source=${localWorkspaceFolder},target=/app,type=bind,consistency=cached",
+    "forwardPorts": [
+        5173
+    ],
+    "postCreateCommand": "npm install",
+    "remoteUser": "node"
+}
